@@ -58,7 +58,7 @@ choco install ~/Downloads/PACKAGES.config -y
 Or if you want to use mine as a starting point:
 
 ```powershell
-Invoke-WebRequest -Uri https://raw.githubusercontent.com/PHeonix25/PHeonix25.github.io/master/assets/choco.config -OutFile ~/choco.config;
+Invoke-WebRequest -Uri https://hermens.com.au/assets/choco.config -OutFile ~/choco.config;
 choco install (Resolve-Path ~/choco.config).Path -y
 ```
 
@@ -82,7 +82,7 @@ For a work machine, this is not ideal because of the amount of demos and screen-
 Over the years I've found the "_right combination_" that works for me, and saved it as a Registry file: [solarized-dark.reg](/assets/solarized-dark.reg).
 This was based off the work of Niel Pankey's [cmd-colors-solarized](https://github.com/neilpa/cmd-colors-solarized) with a slight modification of the purple color.
 
-~~Import [this one](https://raw.githubusercontent.com/PHeonix25/PHeonix25.github.io/master/assets/solarized-dark.reg) into your registry~~, or if you want to know more about how to apply it system-wide, go check out the README [over here](https://github.com/neilpa/cmd-colors-solarized).
+~~Import [this one](/assets/solarized-dark.reg) into your registry~~, or if you want to know more about how to apply it system-wide, go check out the README [over here](https://github.com/neilpa/cmd-colors-solarized).
 
 > **UPDATE 2019-02-07:** This didn't work when I tried it this time around... Please just follow the instructions in the `cmd-colors-solarized` git repo instead.
 
@@ -92,10 +92,10 @@ The last thing that I always load onto a new machine is my [Microsoft.Powershell
 
 There are a few custom commands I have saved in there (like `Start-Splunk` or `Start-Solution`), but the main reason I use it is to customise the prompt.
 
-Also, having it load my keys (saved in Dropbox) and show the Git status on the command line is a huge help when I'm developing. I'll normally run `Set-Prompt GitHub` whenever I'm starting work to make sure the environment is configured. You can [check it out here](https://github.com/PHeonix25/PHeonix25.github.io/blob/master/assets/Microsoft.Powershell_profile.ps1#L49), or download the whole thing like so:
+Also, having it load my keys (saved in Dropbox) and show the Git status on the command line is a huge help when I'm developing. I'll normally run `Set-Prompt GitHub` whenever I'm starting work to make sure the environment is configured. You can [check it out here](/assets/Microsoft.Powershell_profile.ps1), or download the whole thing like so:
 
 ```powershell
-Invoke-WebRequest -Uri https://raw.githubusercontent.com/PHeonix25/PHeonix25.github.io/master/assets/Microsoft.Powershell_profile.ps1 -OutFile ~/Documents/WindowsPowerShell/Microsoft.Powershell_profile.ps1;
+Invoke-WebRequest -Uri https://hermens.com.au/assets/Microsoft.Powershell_profile.ps1 -OutFile ~/Documents/WindowsPowerShell/Microsoft.Powershell_profile.ps1;
 . (Resolve-Path ~/Documents/WindowsPowerShell/Microsoft.Powershell_profile.ps1)
 ```
 

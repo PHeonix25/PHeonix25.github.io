@@ -125,7 +125,7 @@ function transformBody(body) {
     /\{%-?\s*post_url\s+([\w-]+?)(?:\.md)?\s*-?%\}/g,
     (_match, slug) => {
       postUrlCount++;
-      return `/writing/${slug}`;
+      return `/writing/${slug.toLowerCase()}`;
     }
   );
 
