@@ -325,7 +325,7 @@ if (DRY) {
   log('\n  🔍 Dry run complete - no files were written.');
   log('  Run without --dry to apply changes.\n');
 } else {
-  log('\n  ✅ Done. Run `npm run dev` to verify images are loading.\n');
+  log('\n  ✅ Done. Run `pnpm dev` to verify images are loading.\n');
 }
 
 // ─── Resolver helper ─────────────────────────────────────────────────────────

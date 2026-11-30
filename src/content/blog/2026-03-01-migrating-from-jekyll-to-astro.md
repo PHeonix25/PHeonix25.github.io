@@ -166,7 +166,7 @@ node migrate-posts.mjs --source ../_posts --dest ./src/content/blog
 
 ## Deployment
 
-Deployment to GitHub Pages uses the official Astro GitHub Action. The workflow file is straightforward:
+Deployment to GitHub Pages uses GitHub Actions. A simplified version of the workflow is:
 
 ```yaml
 name: Deploy to GitHub Pages
@@ -185,13 +185,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: pnpm/setup@v3
         with:
-          node-version: 22
-          cache: npm
+          runtime: node@24
+          install: false
       - uses: actions/configure-pages@v4
-      - run: npm ci
-      - run: npm run build
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm lint
+      - run: pnpm check
+      - run: pnpm build
       - uses: actions/upload-pages-artifact@v3
         with:
           path: ./dist
