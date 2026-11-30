@@ -16,7 +16,7 @@ Redesigned blog for [hermens.com.au](https://hermens.com.au) - migrated from Jek
 ```powershell
 pnpm install --frozen-lockfile
 pnpm dev       # http://localhost:4321
-pnpm lint      # Astro and TypeScript lint rules
+pnpm lint      # Astro, accessibility, and TypeScript lint rules
 pnpm check     # Astro and TypeScript diagnostics
 pnpm build     # production build into ./dist
 pnpm preview   # preview the production build locally

@@ -1,0 +1,5 @@
+# Prevent Astro's unused optional accessibility peer from being installed.
+autoInstallPeers: false
+overrides:
+  # Avoid the vulnerable minimatch 10.x dependency in the fork.
+  eslint-plugin-jsx-a11y-x>minimatch: ^11.0.9

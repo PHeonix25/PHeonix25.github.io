@@ -8,6 +8,7 @@ export default [
   js.configs.recommended,
   ...tseslint.configs.recommended,
   ...astro.configs.recommended,
+  ...astro.configs['jsx-a11y-recommended'],
   {
     files: ['**/*.mjs'],
     languageOptions: { globals: globals.node },
@@ -17,6 +18,10 @@ export default [
     languageOptions: {
       globals: globals.browser,
       parserOptions: { parser: tseslint.parser },
+    },
+    rules: {
+      // Safari may omit unstyled lists from the accessibility tree.
+      'astro/jsx-a11y/no-redundant-roles': ['error', { ul: ['list'], ol: ['list'], nav: ['navigation'] }],
     },
   },
 ];
