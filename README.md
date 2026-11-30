@@ -133,7 +133,7 @@ The `public/CNAME` file is what keeps the custom domain attached on every deploy
 
 The site URL (`https://hermens.com.au`) is set in `astro.config.mjs`.
 
-The default social image is `public/og-default.png`; its editable source is `src/assets/og-default.svg`. Social platforms receive a 1200 × 630 PNG.
+The default social image is [`public/og-default.png`](public/og-default.png). Replace this PNG directly when updating the site's social preview; no SVG source is required. Keeping it in `public/` preserves the stable `/og-default.png` URL used by Open Graph and Twitter metadata.
 
 ### First-time migration from the Jekyll repo
 

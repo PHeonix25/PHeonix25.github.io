@@ -65,6 +65,7 @@ test('skip link and social preview are available', async ({ page, request }) => 
   await expect(page.locator('#main-content')).toBeFocused();
   const image = await page.locator('meta[property="og:image"]').getAttribute('content');
   expect(image).toBe('https://hermens.com.au/og-default.png');
+  await expect(page.locator('meta[name="twitter:image"]')).toHaveAttribute('content', image);
   const response = await request.get('/og-default.png');
   expect(response.ok()).toBeTruthy();
   expect(response.headers()['content-type']).toContain('image/png');
