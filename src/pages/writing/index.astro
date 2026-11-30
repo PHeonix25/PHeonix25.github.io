@@ -20,13 +20,12 @@ const categories = ['all', 'engineering', 'leadership', 'speaking', 'personal', 
   </section>
 
   <!-- Filter tabs -->
-  <div class="filter-bar" role="tablist" aria-label="Filter posts by category">
+  <div class="filter-bar" role="group" aria-label="Filter posts by category">
     {categories.map(cat => (
       <button
-        role="tab"
         data-cat={cat}
         class={`filter-btn ${cat === 'all' ? 'active' : ''}`}
-        aria-selected={cat === 'all' ? 'true' : 'false'}
+        aria-pressed={cat === 'all' ? 'true' : 'false'}
       >
         {cat === 'all' ? 'All' : cat.charAt(0).toUpperCase() + cat.slice(1)}
         <span class="count">
@@ -128,7 +127,7 @@ const categories = ['all', 'engineering', 'leadership', 'speaking', 'personal', 
 
   .count {
     font-size: 0.55rem;
-    color: var(--grey-2);
+    color: var(--grey-4);
     background: var(--grey-1);
     padding: 0.1rem 0.4rem;
     border-radius: 2px;
@@ -147,7 +146,7 @@ const categories = ['all', 'engineering', 'leadership', 'speaking', 'personal', 
   }
 
   .post-grid-item { display: contents; }
-  .post-grid-item.hidden { display: none; }
+  .post-grid-item[hidden] { display: none; }
 
   @media (max-width: 900px) {
     .writing-hero { padding: 3rem 1.5rem; }
@@ -166,14 +165,14 @@ const categories = ['all', 'engineering', 'leadership', 'speaking', 'personal', 
 
       btns.forEach(b => {
         b.classList.remove('active');
-        b.setAttribute('aria-selected', 'false');
+        b.setAttribute('aria-pressed', 'false');
       });
       btn.classList.add('active');
-      btn.setAttribute('aria-selected', 'true');
+      btn.setAttribute('aria-pressed', 'true');
 
       items.forEach(item => {
         const match = cat === 'all' || item.dataset.category === cat;
-        item.classList.toggle('hidden', !match);
+        item.hidden = !match;
       });
     });
   });
