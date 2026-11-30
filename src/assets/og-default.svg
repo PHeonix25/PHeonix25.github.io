@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#1c1e22"/>
+  <path d="M0 0h18v630H0z" fill="#00d4d4"/>
+  <path d="M865 0h335v630H865z" fill="#242830"/>
+  <path d="M950 0h2v630h-2zM1040 0h2v630h-2zM1130 0h2v630h-2z" fill="#2f3440"/>
+  <circle cx="1030" cy="315" r="115" fill="none" stroke="#00d4d4" stroke-width="2" opacity=".5"/>
+  <circle cx="1030" cy="315" r="160" fill="none" stroke="#00d4d4" stroke-width="1" opacity=".2"/>
+  <text x="90" y="130" fill="#00d4d4" font-family="Arial, sans-serif" font-size="24" font-weight="bold" letter-spacing="6">ENGINEERING / LEADERSHIP</text>
+  <text x="85" y="300" fill="#e8eaed" font-family="Arial, sans-serif" font-size="100" font-weight="bold" letter-spacing="-3">PAT HERMENS</text>
+  <path d="M90 350h100" stroke="#ff7a3d" stroke-width="5"/>
+  <text x="90" y="420" fill="#b8bec8" font-family="Arial, sans-serif" font-size="34">Ideas for building better things.</text>
+  <text x="90" y="550" fill="#9aa0aa" font-family="Arial, sans-serif" font-size="24" letter-spacing="3">HERMENS.COM.AU</text>
+</svg>
