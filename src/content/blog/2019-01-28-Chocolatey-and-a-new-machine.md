@@ -49,7 +49,7 @@ choco install -y wsl-ubuntu-1804
 
 > **NOTE:** Unfortunately, Chocolatey doesn't have a command (YET) to export everything that you have installed to a format that it can re-read. You can follow the development of this feature in [this feature request](https://github.com/chocolatey/choco/issues/357), but for now we can use the [`InstChoco`](https://chocolatey.org/packages/instchoco) package.
 
-Once you have a PACKAGES.CONFIG file ([here's mine for if you're interested](https://github.com/PHeonix25/PHeonix25.github.io/blob/2a21549d514d3b04b121a3691ac643a06f6eca16/assets/choco.config)), it's pretty easy to tell Chocolatey to let rip:
+Once you have a PACKAGES.CONFIG file ([here's mine for if you're interested](/assets/choco.config)), it's pretty easy to tell Chocolatey to let rip:
 
 ```powershell
 choco install ~/Downloads/PACKAGES.config -y
@@ -58,7 +58,7 @@ choco install ~/Downloads/PACKAGES.config -y
 Or if you want to use mine as a starting point:
 
 ```powershell
-Invoke-WebRequest -Uri https://raw.githubusercontent.com/PHeonix25/PHeonix25.github.io/2a21549d514d3b04b121a3691ac643a06f6eca16/assets/choco.config -OutFile ~/choco.config;
+Invoke-WebRequest -Uri https://hermens.com.au/assets/choco.config -OutFile ~/choco.config;
 choco install (Resolve-Path ~/choco.config).Path -y
 ```
 
@@ -79,23 +79,23 @@ At least this way it's all automated and I hope this gets you up and running fas
 One of the things that I like to do, depending on if it's a work machine or not, is personalise the console to set the color-scheme.
 For a work machine, this is not ideal because of the amount of demos and screen-sharing I need to do, but for a personal machine, like the one I use to blog late at night, changing everything over to a [Solarized Dark](https://ethanschoonover.com/solarized/) theme.
 
-Over the years I've found the "_right combination_" that works for me, and saved it as a Registry file: [solarized-dark.reg](https://github.com/PHeonix25/PHeonix25.github.io/blob/c0c7e780934dfd0263686006acc7b1d80dca84ad/assets/solarized-dark.reg).
+Over the years I've found the "_right combination_" that works for me, and saved it as a Registry file: [solarized-dark.reg](/assets/solarized-dark.reg).
 This was based off the work of Niel Pankey's [cmd-colors-solarized](https://github.com/neilpa/cmd-colors-solarized) with a slight modification of the purple color.
 
-~~Import [this one](https://raw.githubusercontent.com/PHeonix25/PHeonix25.github.io/c0c7e780934dfd0263686006acc7b1d80dca84ad/assets/solarized-dark.reg) into your registry~~, or if you want to know more about how to apply it system-wide, go check out the README [over here](https://github.com/neilpa/cmd-colors-solarized).
+~~Import [this one](/assets/solarized-dark.reg) into your registry~~, or if you want to know more about how to apply it system-wide, go check out the README [over here](https://github.com/neilpa/cmd-colors-solarized).
 
 > **UPDATE 2019-02-07:** This didn't work when I tried it this time around... Please just follow the instructions in the `cmd-colors-solarized` git repo instead.
 
 #### Customise PowerShell
 
-The last thing that I always load onto a new machine is my [Microsoft.Powershell_profile.ps1](https://github.com/PHeonix25/PHeonix25.github.io/blob/2a21549d514d3b04b121a3691ac643a06f6eca16/assets/Microsoft.Powershell_profile.ps1). I drop this file into `~/Documents/WindowsPowerShell` which is on the PATH so that it gets loaded by default whenever I open PowerShell.
+The last thing that I always load onto a new machine is my [Microsoft.Powershell_profile.ps1](/assets/Microsoft.Powershell_profile.ps1). I drop this file into `~/Documents/WindowsPowerShell` which is on the PATH so that it gets loaded by default whenever I open PowerShell.
 
 There are a few custom commands I have saved in there (like `Start-Splunk` or `Start-Solution`), but the main reason I use it is to customise the prompt.
 
-Also, having it load my keys (saved in Dropbox) and show the Git status on the command line is a huge help when I'm developing. I'll normally run `Set-Prompt GitHub` whenever I'm starting work to make sure the environment is configured. You can [check it out here](https://github.com/PHeonix25/PHeonix25.github.io/blob/2a21549d514d3b04b121a3691ac643a06f6eca16/assets/Microsoft.Powershell_profile.ps1#L49), or download the whole thing like so:
+Also, having it load my keys (saved in Dropbox) and show the Git status on the command line is a huge help when I'm developing. I'll normally run `Set-Prompt GitHub` whenever I'm starting work to make sure the environment is configured. You can [check it out here](/assets/Microsoft.Powershell_profile.ps1), or download the whole thing like so:
 
 ```powershell
-Invoke-WebRequest -Uri https://raw.githubusercontent.com/PHeonix25/PHeonix25.github.io/2a21549d514d3b04b121a3691ac643a06f6eca16/assets/Microsoft.Powershell_profile.ps1 -OutFile ~/Documents/WindowsPowerShell/Microsoft.Powershell_profile.ps1;
+Invoke-WebRequest -Uri https://hermens.com.au/assets/Microsoft.Powershell_profile.ps1 -OutFile ~/Documents/WindowsPowerShell/Microsoft.Powershell_profile.ps1;
 . (Resolve-Path ~/Documents/WindowsPowerShell/Microsoft.Powershell_profile.ps1)
 ```
 
