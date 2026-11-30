@@ -52,6 +52,12 @@ jobs:
           # Passes the correct site URL into Astro
           SITE: ${{ steps.pages.outputs.origin }}
 
+      - name: Install Chromium
+        run: pnpm exec playwright install --with-deps chromium
+
+      - name: Browser smoke tests
+        run: pnpm test:e2e
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:

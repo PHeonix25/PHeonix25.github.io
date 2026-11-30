@@ -10,6 +10,8 @@ Redesigned blog for [hermens.com.au](https://hermens.com.au) - migrated from Jek
 - **GitHub Actions** - build and deploy to GitHub Pages
 - **`@astrojs/rss`** - RSS feed at `/feed.xml`
 - **`@astrojs/sitemap`** - auto-generated sitemap
+- **Pagefind** - static full-text search across published articles
+- **Playwright and axe** - browser and accessibility smoke tests
 
 ## Local development
 
@@ -20,11 +22,13 @@ pnpm lint      # Astro, accessibility, and TypeScript lint rules
 pnpm check     # Astro and TypeScript diagnostics
 pnpm build     # production build and internal link check
 pnpm preview   # preview the production build locally
+pnpm exec playwright install chromium # install the browser once
+pnpm test:e2e  # test the production build in desktop and mobile Chromium
 ```
 
 Requires Node 24.16+ in the 24.x line (or 22.22.3+ in 22.x, or 26.3+) and [pnpm](https://pnpm.io/installation). The pnpm version is pinned in `package.json`. Run `pnpm lint`, `pnpm check`, and `pnpm build` before contributing; CI runs the same checks for pull requests.
 
-The build checks generated pages for broken internal links, anchors, and images. External links are not checked.
+The build indexes published article content with Pagefind before checking generated pages for broken internal links, anchors, and images. Search requires JavaScript and is available in the production build and preview, not the development server. Run `pnpm build` before `pnpm test:e2e`; the tests start their own preview server on port 4321. External links are not checked.
 
 ## Project structure
 
@@ -51,6 +55,7 @@ src/
 │   ├── index.astro          # Homepage
 │   ├── about.astro
 │   ├── archive.astro        # All posts grouped by year
+│   ├── search.astro         # Full-text article search
 │   ├── speaking.astro       # Talks list
 │   ├── speaking/
 │   │   └── video.astro      # Video gallery
@@ -114,7 +119,7 @@ The script:
 The site lives in the **`PHeonix25/PHeonix25.github.io`** repo and is served by GitHub Pages at `hermens.com.au`. Push to `main` and the workflow at [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) will:
 
 1. Install dependencies (`pnpm install --frozen-lockfile`)
-2. Run lint, Astro checks, and build (`pnpm lint`, `pnpm check`, `pnpm build`)
+2. Run lint, Astro checks, build, and browser smoke tests
 3. Deploy `./dist` to GitHub Pages
 
 The `public/CNAME` file is what keeps the custom domain attached on every deploy.
@@ -127,6 +132,8 @@ The `public/CNAME` file is what keeps the custom domain attached on every deploy
 4. Push to `main` - it deploys automatically
 
 The site URL (`https://hermens.com.au`) is set in `astro.config.mjs`.
+
+The default social image is `public/og-default.png`; its editable source is `src/assets/og-default.svg`. Social platforms receive a 1200 × 630 PNG.
 
 ### First-time migration from the Jekyll repo
 

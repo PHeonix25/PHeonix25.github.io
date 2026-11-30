@@ -1,6 +1,8 @@
 # Build output
 dist/
 .astro/
+playwright-report/
+test-results/
 
 # Dependencies
 node_modules/
