@@ -1,13 +1,251 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
-  <rect width="1200" height="630" fill="#1c1e22"/>
-  <path d="M0 0h18v630H0z" fill="#00d4d4"/>
-  <path d="M865 0h335v630H865z" fill="#242830"/>
-  <path d="M950 0h2v630h-2zM1040 0h2v630h-2zM1130 0h2v630h-2z" fill="#2f3440"/>
-  <circle cx="1030" cy="315" r="115" fill="none" stroke="#00d4d4" stroke-width="2" opacity=".5"/>
-  <circle cx="1030" cy="315" r="160" fill="none" stroke="#00d4d4" stroke-width="1" opacity=".2"/>
-  <text x="90" y="130" fill="#00d4d4" font-family="Arial, sans-serif" font-size="24" font-weight="bold" letter-spacing="6">ENGINEERING / LEADERSHIP</text>
-  <text x="85" y="300" fill="#e8eaed" font-family="Arial, sans-serif" font-size="100" font-weight="bold" letter-spacing="-3">PAT HERMENS</text>
-  <path d="M90 350h100" stroke="#ff7a3d" stroke-width="5"/>
-  <text x="90" y="420" fill="#b8bec8" font-family="Arial, sans-serif" font-size="34">Ideas for building better things.</text>
-  <text x="90" y="550" fill="#9aa0aa" font-family="Arial, sans-serif" font-size="24" letter-spacing="3">HERMENS.COM.AU</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <style>
+      700;800&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap');
+      .title-solid {
+        font-family: 'Barlow Condensed', 'Arial Narrow', Impact, sans-serif;
+        font-weight: 800;
+        font-size: 112px;
+        fill: #f0ece0;
+        letter-spacing: 1px;
+      }
+      .title-outline {
+        font-family: 'Barlow Condensed', 'Arial Narrow', Impact, sans-serif;
+        font-weight: 800;
+        font-size: 112px;
+        fill: none;
+        stroke: #f0ece0;
+        stroke-width: 2.2px;
+        letter-spacing: 1.5px;
+      }
+      .subtitle {
+        font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif;
+        font-weight: 500;
+        font-size: 36px;
+        fill: #f0ece0;
+        letter-spacing: 0.6px;
+      }
+      .domain {
+        font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+        font-weight: 400;
+        font-size: 19px;
+        fill: #f0ece0;
+        letter-spacing: 0.4px;
+      }
+    </style>
+
+    
+    <pattern id="bg-grid" width="37.63" height="37.63" patternUnits="userSpaceOnUse">
+      <path d="M 37.63 0 L 0 0 0 37.63" fill="none" stroke="#333b44" stroke-width="1" stroke-opacity="0.65" />
+    </pattern>
+
+    
+    <radialGradient id="hub-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0bb8db" stop-opacity="0.24" />
+      <stop offset="55%" stop-color="#0bb8db" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#0bb8db" stop-opacity="0" />
+    </radialGradient>
+
+    
+    <filter id="grain" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="2" stitchTiles="stitch" result="noise" />
+      <feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 0.045 0" in="noise" result="coloredNoise" />
+      <feComposite operator="in" in="coloredNoise" in2="SourceGraphic" />
+    </filter>
+  </defs>
+
+  
+  <rect width="1200" height="630" fill="#13161b" />
+  <rect width="1200" height="630" fill="url(#bg-grid)" />
+
+  
+  <circle cx="885" cy="315" r="245" fill="url(#hub-glow)" />
+
+  
+  <g transform="translate(74, 0)">
+    
+    <text x="0" y="246" class="title-solid">PAT</text>
+    <text x="0" y="352" class="title-outline">HERMENS</text>
+
+    
+    <rect x="0" y="384" width="6" height="44" fill="#0bb8db" />
+    <text x="20" y="418" class="subtitle">Engineering &amp; Leadership</text>
+    <polyline points="354,384 366,384 366,428 354,428" fill="none" stroke="#0bb8db" stroke-width="2" />
+
+    
+    <g stroke="#5e6b78" stroke-width="1.2">
+      <line x1="0" y1="464" x2="0" y2="478" />
+      <line x1="11" y1="468" x2="11" y2="478" />
+      <line x1="22" y1="468" x2="22" y2="478" />
+      <line x1="33" y1="468" x2="33" y2="478" />
+      <line x1="44" y1="468" x2="44" y2="478" />
+      <line x1="55" y1="462" x2="55" y2="478" />
+      <line x1="66" y1="468" x2="66" y2="478" />
+      <line x1="77" y1="468" x2="77" y2="478" />
+      <line x1="88" y1="468" x2="88" y2="478" />
+      <line x1="99" y1="468" x2="99" y2="478" />
+      <line x1="110" y1="462" x2="110" y2="478" />
+      <line x1="121" y1="468" x2="121" y2="478" />
+      <line x1="132" y1="468" x2="132" y2="478" />
+      <line x1="143" y1="468" x2="143" y2="478" />
+      <line x1="154" y1="468" x2="154" y2="478" />
+      <line x1="165" y1="462" x2="165" y2="478" />
+      <line x1="176" y1="468" x2="176" y2="478" />
+      <line x1="187" y1="468" x2="187" y2="478" />
+      <line x1="198" y1="468" x2="198" y2="478" />
+      <line x1="209" y1="468" x2="209" y2="478" />
+      <line x1="220" y1="464" x2="220" y2="478" />
+    </g>
+
+    
+    <rect x="0" y="494" width="186" height="38" fill="#13161b" stroke="#46515c" stroke-width="1.4" />
+    <text x="16" y="519" class="domain">hermens.com.au</text>
+    <line x1="198" y1="513" x2="334" y2="513" stroke="#5e6b78" stroke-width="1.2" />
+    <line x1="334" y1="507" x2="334" y2="519" stroke="#5e6b78" stroke-width="1.2" />
+  </g>
+
+  
+  <g>
+    
+    <g fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="710,204 710,248 738,276 785,276" stroke="#5e6b78" />
+      <circle cx="710" cy="200" r="3.5" stroke="#5e6b78" />
+
+      <polyline points="656,222 686,222 728,264 785,264" stroke="#0bb8db" />
+      <circle cx="652" cy="222" r="3.5" stroke="#0bb8db" />
+
+      <polyline points="674,262 694,262 720,288 785,288" stroke="#0bb8db" />
+      <circle cx="670" cy="262" r="3.5" stroke="#0bb8db" />
+
+      <polyline points="576,274 654,274 682,302 785,302" stroke="#0bb8db" />
+      <circle cx="572" cy="274" r="3.5" stroke="#0bb8db" />
+
+      <polyline points="618,288 648,288 672,312 785,312" stroke="#5e6b78" />
+      <circle cx="614" cy="288" r="3.5" stroke="#5e6b78" />
+
+      
+      <line x1="684" y1="318" x2="785" y2="318" stroke="#0bb8db" stroke-width="3" />
+      <circle cx="680" cy="318" r="4" fill="#0bb8db" />
+
+      <polyline points="684,330 740,330 760,330" stroke="#5e6b78" />
+      <circle cx="680" cy="330" r="3.5" stroke="#5e6b78" />
+
+      <polyline points="616,342 648,342 672,324 785,324" stroke="#5e6b78" />
+      <circle cx="612" cy="342" r="3.5" stroke="#5e6b78" />
+
+      <polyline points="586,362 652,362 688,334 785,334" stroke="#0bb8db" />
+      <circle cx="582" cy="362" r="3.5" stroke="#0bb8db" />
+
+      <polyline points="674,386 694,386 732,348 785,348" stroke="#0bb8db" />
+      <circle cx="670" cy="386" r="3.5" stroke="#0bb8db" />
+
+      <polyline points="642,406 688,406 738,358 785,358" stroke="#0bb8db" />
+      <circle cx="638" cy="406" r="3.5" stroke="#0bb8db" />
+
+      <polyline points="620,436 696,436 752,380 785,380" stroke="#0bb8db" />
+      <circle cx="616" cy="436" r="3.5" stroke="#0bb8db" />
+
+      
+      <line x1="564" y1="315" x2="648" y2="315" stroke="#5e6b78" stroke-width="1.2" />
+      <line x1="564" y1="309" x2="564" y2="321" stroke="#5e6b78" stroke-width="1.2" />
+      <line x1="632" y1="310" x2="632" y2="320" stroke="#5e6b78" stroke-width="1.2" />
+      <line x1="648" y1="310" x2="648" y2="320" stroke="#5e6b78" stroke-width="1.2" />
+    </g>
+
+    
+    <g fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="1030,272 1106,272 1146,232 1200,232" stroke="#0bb8db" />
+      <polyline points="1030,286 1114,286 1152,248 1200,248" stroke="#5e6b78" />
+      <polyline points="1030,300 1122,300 1158,264 1200,264" stroke="#0bb8db" />
+      <line x1="1030" y1="315" x2="1200" y2="315" stroke="#0bb8db" stroke-width="3" />
+      <polyline points="1030,328 1126,328 1166,368 1200,368" stroke="#0bb8db" />
+      <polyline points="1030,340 1116,340 1160,384 1200,384" stroke="#5e6b78" />
+      <polyline points="1030,352 1104,352 1154,402 1200,402" stroke="#0bb8db" />
+      <polyline points="1030,366 1084,366 1126,408" stroke="#5e6b78" />
+      <circle cx="1130" cy="412" r="3.5" stroke="#5e6b78" />
+      <polyline points="1020,386 1068,386 1114,432" stroke="#5e6b78" />
+      <circle cx="1118" cy="436" r="3.5" stroke="#5e6b78" />
+    </g>
+
+    
+    <circle cx="898" cy="315" r="186" fill="none" stroke="#5e6b78" stroke-width="1.3" stroke-dasharray="4 5" />
+    <circle cx="776" cy="176" r="12" fill="#13161b" stroke="#dc5c2a" stroke-width="1.5" />
+    <circle cx="776" cy="176" r="4.5" fill="#dc5c2a" />
+
+    
+    <g transform="translate(782, 444)">
+      <circle cx="0" cy="0" r="54" fill="none" stroke="#5e6b78" stroke-width="1.2" stroke-dasharray="4 4" />
+      <circle cx="0" cy="0" r="30" fill="#0bb8db" fill-opacity="0.16" stroke="#5e6b78" stroke-width="1.5" />
+      <circle cx="0" cy="0" r="12" fill="none" stroke="#dc5c2a" stroke-width="2.5" />
+      <circle cx="0" cy="0" r="4.5" fill="#dc5c2a" />
+      <polyline points="-30,0 -84,0 -84,-56" fill="none" stroke="#5e6b78" stroke-width="1.5" />
+    </g>
+
+    
+    <g transform="translate(1012, 188)">
+      <path d="M -52,-52 A 74,74 0 0,1 52,52" fill="none" stroke="#5e6b78" stroke-width="1.5" />
+      <path d="M -42,-42 A 60,60 0 0,1 42,42" fill="none" stroke="#5e6b78" stroke-width="6" stroke-dasharray="1.5 5.5" />
+      <line x1="0" y1="-84" x2="0" y2="12" stroke="#5e6b78" stroke-width="1.2" />
+      <line x1="-12" y1="0" x2="84" y2="0" stroke="#5e6b78" stroke-width="1.2" />
+      <line x1="0" y1="0" x2="46" y2="-46" stroke="#5e6b78" stroke-width="1.5" />
+    </g>
+
+    
+    <g transform="translate(898, 315)">
+      
+      <line x1="0" y1="-195" x2="0" y2="195" stroke="#5e6b78" stroke-width="1.2" />
+
+      
+      <circle cx="0" cy="0" r="46" fill="#13161b" stroke="#0bb8db" stroke-width="3.5" />
+      <circle cx="0" cy="0" r="56" fill="none" stroke="#f0ece0" stroke-width="2.5" />
+      <circle cx="0" cy="0" r="68" fill="none" stroke="#5e6b78" stroke-width="7" stroke-dasharray="1.5 5.2" />
+
+      
+      <path d="M 0,-80 A 80,80 0 0,0 0,80" fill="none" stroke="#f0ece0" stroke-width="10" />
+      <path d="M 0,-94 A 94,94 0 0,0 0,94" fill="none" stroke="#5e6b78" stroke-width="8" stroke-dasharray="1.5 5.8" />
+      <path d="M 0,-110 A 110,110 0 0,0 0,110" fill="none" stroke="#0bb8db" stroke-width="4" />
+      <path d="M 0,-124 A 124,124 0 0,0 0,124" fill="none" stroke="#f0ece0" stroke-width="12" />
+      <path d="M -18,-122 A 124,124 0 0,0 -18,122" fill="none" stroke="#dc5c2a" stroke-width="3.5" />
+      <circle cx="-18" cy="-122" r="4.5" fill="#dc5c2a" />
+      <path d="M -42,-130 A 136,136 0 0,0 -136,0" fill="none" stroke="#0bb8db" stroke-width="11" />
+
+      
+      <path d="M 0,-84 A 84,84 0 0,1 84,0" fill="none" stroke="#dc5c2a" stroke-width="11" />
+      <path d="M 84,0 A 84,84 0 0,1 0,84" fill="none" stroke="#dc5c2a" stroke-width="11" />
+      <path d="M 0,-100 A 100,100 0 0,1 0,100" fill="none" stroke="#f0ece0" stroke-width="3" />
+      <path d="M 0,-116 A 116,116 0 0,1 0,116" fill="none" stroke="#5e6b78" stroke-width="8" stroke-dasharray="1.5 6" />
+      <path d="M 132,0 A 132,132 0 0,1 0,132" fill="none" stroke="#0bb8db" stroke-width="11" />
+      <path d="M 0,-148 A 148,148 0 0,1 0,148" fill="none" stroke="#f0ece0" stroke-width="3" />
+      <path d="M 0,-166 A 166,166 0 0,1 0,166" fill="none" stroke="#dc5c2a" stroke-width="3" />
+      <path d="M 118,136 A 180,180 0 0,1 46,174" fill="none" stroke="#dc5c2a" stroke-width="10" />
+
+      
+      <line x1="-116" y1="-132" x2="-48" y2="-54" stroke="#5e6b78" stroke-width="1.3" />
+      <line x1="-114" y1="126" x2="-48" y2="54" stroke="#5e6b78" stroke-width="1.3" />
+      <circle cx="-72" cy="79" r="4" fill="#0bb8db" />
+      <line x1="48" y1="-54" x2="128" y2="-144" stroke="#5e6b78" stroke-width="1.3" />
+      <circle cx="106" cy="-120" r="4" fill="#0bb8db" />
+      <line x1="48" y1="54" x2="148" y2="166" stroke="#5e6b78" stroke-width="1.3" />
+    </g>
+
+    
+    <g transform="translate(1056, 422)" stroke="#5e6b78" stroke-width="1.2">
+      <line x1="0" y1="0" x2="0" y2="112" />
+      <line x1="0" y1="0" x2="18" y2="0" />
+      <line x1="0" y1="10" x2="10" y2="10" />
+      <line x1="0" y1="20" x2="10" y2="20" />
+      <line x1="0" y1="30" x2="18" y2="30" />
+      <line x1="0" y1="40" x2="10" y2="40" />
+      <line x1="0" y1="50" x2="10" y2="50" />
+      <line x1="0" y1="60" x2="18" y2="60" />
+      <line x1="0" y1="70" x2="10" y2="70" />
+      <line x1="0" y1="80" x2="10" y2="80" />
+      <line x1="0" y1="90" x2="18" y2="90" />
+      <line x1="0" y1="100" x2="10" y2="100" />
+      <line x1="0" y1="112" x2="18" y2="112" />
+    </g>
+  </g>
+
+  
+  <rect width="1200" height="630" fill="#ffffff" opacity="0.03" filter="url(#grain)" pointer-events="none" />
 </svg>
