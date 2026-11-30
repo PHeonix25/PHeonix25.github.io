@@ -76,7 +76,6 @@ const ASSET_EXTENSIONS = new Set([
 // ─── Helpers ──────────────────────────────────────────────────────────────────
 
 function log(msg)  { console.log(msg); }
-function info(msg) { console.log(`   ${msg}`); }
 function ok(msg)   { console.log(`   ✅ ${msg}`); }
 function warn(msg) { console.log(`   ⚠️  ${msg}`); }
 function err(msg)  { console.error(`   ❌ ${msg}`); }
@@ -168,7 +167,7 @@ let skipped  = 0;
 /** @type {Map<string, string>} */
 const urlRewriteMap = new Map();
 
-for (const [key, { srcPath, relFromAssetDir, assetDir }] of assetMap) {
+for (const { srcPath, relFromAssetDir, assetDir } of assetMap.values()) {
   const filename     = path.basename(relFromAssetDir);
   // Preserve subdir structure within the asset dir, but flatten the
   // top-level dir name (assets/img/ → assets/, images/ → assets/, etc.)

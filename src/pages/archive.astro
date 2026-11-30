@@ -34,7 +34,7 @@ const years = Object.keys(byYear).map(Number).sort((a, b) => b - a);
           <span class="year-count">{byYear[year].length} post{byYear[year].length !== 1 ? 's' : ''}</span>
         </div>
         <div class="year-posts">
-          {byYear[year].map((post, i) => (
+          {byYear[year].map(post => (
             <PostRow
               index={allPosts.indexOf(post) + 1}
               slug={post.id}
