@@ -6,7 +6,7 @@ category: personal
 tags: [career, personal-growth, speaking, storytelling, motivation, retrospective]
 ---
 
-I started my [2018 retrospective](/2018/12/31/Wow-what-a-year/) by questioning what motivates me, which has been a big part of my bio for a long time. Do _"interesting problems & inspiring solutions"_ still _"get me out of bed in the morning"_? In this post I'll talk about why that's not necessarily the case, and what's going to replace it.
+I started my [2018 retrospective](/writing/2018-12-31-wow-what-a-year/) by questioning what motivates me, which has been a big part of my bio for a long time. Do _"interesting problems & inspiring solutions"_ still _"get me out of bed in the morning"_? In this post I'll talk about why that's not necessarily the case, and what's going to replace it.
 
 A few keen observers that read my last post asked me why I didn't close out the introduction with a matching conclusion.
 The truth is, because I wasn't ready to talk about it.
@@ -19,7 +19,7 @@ A lot of the challenges I had in my day-job were certainly challenging, and requ
 
 It felt -- and to a degree, still feels -- like I'm just punching the clock, doing the same hours, but with less results, and a lot more disappointment, but of course, I covered _some of_ that in the retrospective.
 
-So I started using [the results of the retro](/2018/12/31/Wow-what-a-year/#adapt) to figure out what gave me energy, and what I wanted to focus on: what did I do that could continue to give me concrete, repeatable, identifiable results, directly correlated with my inputs, much like coding did (and continues to).
+So I started using [the results of the retro](/writing/2018-12-31-wow-what-a-year/#adapt) to figure out what gave me energy, and what I wanted to focus on: what did I do that could continue to give me concrete, repeatable, identifiable results, directly correlated with my inputs, much like coding did (and continues to).
 
 Now, I love my job.
 I love that I can enable and empower so many people in the position that have.

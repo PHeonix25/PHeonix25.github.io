@@ -4,7 +4,7 @@ Redesigned blog for [hermens.com.au](https://hermens.com.au) - migrated from Jek
 
 ## Stack
 
-- **[Astro 6](https://astro.build)** - static site generator (content collections via the `glob` loader)
+- **[Astro 7](https://astro.build)** - static site generator (content collections via the `glob` loader)
 - **Vanilla CSS** - no Tailwind; all design tokens via CSS custom properties
 - **Shiki** - syntax highlighting (theme: `one-dark-pro`)
 - **GitHub Actions** - build and deploy to GitHub Pages
@@ -14,13 +14,17 @@ Redesigned blog for [hermens.com.au](https://hermens.com.au) - migrated from Jek
 ## Local development
 
 ```powershell
-npm install
-npm run dev       # http://localhost:4321
-npm run build     # production build into ./dist
-npm run preview   # preview the production build locally
+pnpm install --frozen-lockfile
+pnpm dev       # http://localhost:4321
+pnpm lint      # Astro, accessibility, and TypeScript lint rules
+pnpm check     # Astro and TypeScript diagnostics
+pnpm build     # production build and internal link check
+pnpm preview   # preview the production build locally
 ```
 
-Requires Node 20+.
+Requires Node 24.16+ in the 24.x line (or 22.22.3+ in 22.x, or 26.3+) and [pnpm](https://pnpm.io/installation). The pnpm version is pinned in `package.json`. Run `pnpm lint`, `pnpm check`, and `pnpm build` before contributing; CI runs the same checks for pull requests.
+
+The build checks generated pages for broken internal links, anchors, and images. External links are not checked.
 
 ## Project structure
 
@@ -109,8 +113,8 @@ The script:
 
 The site lives in the **`PHeonix25/PHeonix25.github.io`** repo and is served by GitHub Pages at `hermens.com.au`. Push to `main` and the workflow at [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) will:
 
-1. Install dependencies (`npm ci`)
-2. Build (`npm run build`)
+1. Install dependencies (`pnpm install --frozen-lockfile`)
+2. Run lint, Astro checks, and build (`pnpm lint`, `pnpm check`, `pnpm build`)
 3. Deploy `./dist` to GitHub Pages
 
 The `public/CNAME` file is what keeps the custom domain attached on every deploy.

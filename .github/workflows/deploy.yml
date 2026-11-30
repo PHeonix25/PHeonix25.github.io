@@ -27,21 +27,27 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Setup Node
-        uses: actions/setup-node@v4
+      - name: Setup pnpm and Node
+        uses: pnpm/setup@v3
         with:
-          node-version: 22
-          cache: npm
+          runtime: node@24
+          install: false
 
       - name: Setup GitHub Pages
         id: pages
         uses: actions/configure-pages@v4
 
       - name: Install dependencies
-        run: npm ci
+        run: pnpm install --frozen-lockfile
+
+      - name: Lint
+        run: pnpm lint
+
+      - name: Check Astro and TypeScript
+        run: pnpm check
 
       - name: Build with Astro
-        run: npm run build
+        run: pnpm build
         env:
           # Passes the correct site URL into Astro
           SITE: ${{ steps.pages.outputs.origin }}

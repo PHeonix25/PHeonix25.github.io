@@ -2,9 +2,12 @@
   "name": "hermens-blog",
   "type": "module",
   "version": "1.0.0",
+  "packageManager": "pnpm@11.22.0",
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
+    "check": "astro check",
+    "lint": "eslint .",
     "preview": "astro preview",
     "astro": "astro"
   },
@@ -15,6 +18,13 @@
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.2",
-    "typescript": "^6.0.3"
+    "@eslint/js": "^10.0.1",
+    "astro-better-link-checker": "^1.0.1",
+    "eslint": "^10.16.0",
+    "eslint-plugin-astro": "^3.2.3",
+    "eslint-plugin-jsx-a11y-x": "^0.2.0",
+    "globals": "^17.14.0",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.74.0"
   }
 }

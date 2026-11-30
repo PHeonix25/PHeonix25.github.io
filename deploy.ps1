@@ -90,7 +90,7 @@ if ($oldStatus) {
 
 # Local build must succeed before we publish anything.
 Step 'Local build smoke test'
-Run 'npm run build' $here
+Run 'pnpm build' $here
 
 # ── Phase 1: archive the Jekyll site ───────────────────────────────────────
 Step 'Phase 1: archive Jekyll on archive/jekyll branch'

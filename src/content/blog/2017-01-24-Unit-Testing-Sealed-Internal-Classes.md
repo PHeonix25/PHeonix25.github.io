@@ -557,7 +557,7 @@ All that being said; do you have any better examples, or any suggestions for mak
 
 Let me know in the comments below. I'm really hoping there's a better way!
 
-[last-post]:   /writing/2017-01-08-AutoFixture-AutoMoq-and-Unit-Testing
+[last-post]:   /writing/2017-01-08-autofixture-automoq-and-unit-testing
 [adapter]:     <https://en.wikipedia.org/wiki/Adapter_pattern>
 [autofixture]: <https://github.com/AutoFixture/AutoFixture>
 [customis8n]:  <http://blog.ploeh.dk/2011/03/18/EncapsulatingAutoFixtureCustomizations/>
