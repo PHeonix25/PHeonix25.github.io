@@ -1,7 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <rect width="32" height="32" fill="#1c1e22"/>
-  <text x="3" y="24" font-family="'Barlow Condensed', sans-serif" font-weight="900"
-        font-size="22" fill="#e8eaed" letter-spacing="-1">P</text>
-  <text x="17" y="24" font-family="'Barlow Condensed', sans-serif" font-weight="900"
-        font-size="22" fill="#00d4d4">.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <rect width="128" height="128" rx="22" fill="#13161b" />
+
+  
+  <circle cx="64" cy="64" r="52" fill="none" stroke="#0bb8db" stroke-width="5.5" stroke-dasharray="245 82" transform="rotate(-125 64 64)" />
+  <path d="M 101,27 A 52,52 0 0,1 101,101" fill="none" stroke="#dc5c2a" stroke-width="6.5" stroke-linecap="round" />
+
+  
+  <path d="M 25.00,90.89 L 25.00,37.11 L 43.39,37.11 Q 50.25,37.11 54.44,40.43 Q 58.63,43.76 58.63,50.56 L 58.63,56.60 Q 58.63,63.39 54.44,66.72 Q 50.25,70.05 43.39,70.05 L 35.87,70.05 L 35.87,90.89 Z M 35.87,61.60 L 42.34,61.60 Q 47.76,61.60 47.76,56.81 L 47.76,50.35 Q 47.76,45.55 42.34,45.55 L 35.87,45.55 Z M 65.41,90.89 L 65.41,37.11 L 76.27,37.11 L 76.27,59.78 L 92.14,59.78 L 92.14,37.11 L 103.00,37.11 L 103.00,90.89 L 92.14,90.89 L 92.14,68.23 L 76.27,68.23 L 76.27,90.89 Z" fill="#f0ece0" />
 </svg>

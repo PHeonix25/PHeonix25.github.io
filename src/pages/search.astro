@@ -1,0 +1,59 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="Search - Pat Hermens" description="Search the full text of the blog.">
+  <section class="search-page">
+    <p class="eyebrow">Explore the archive</p>
+    <h1>Search writing</h1>
+    <p>Search the full text of published articles.</p>
+    {import.meta.env.DEV ? (
+      <p class="search-notice">Search is available in the production build. Run <code>pnpm build</code> and <code>pnpm preview</code> to try it locally.</p>
+    ) : (
+      <>
+        <link rel="stylesheet" href="/pagefind/pagefind-component-ui.css" />
+        <script is:inline type="module" src="/pagefind/pagefind-component-ui.js"></script>
+        <div class="search-ui" data-pf-theme="dark">
+          <pagefind-input placeholder="Search articles"></pagefind-input>
+          <pagefind-summary default-message="Enter a search term to get started."></pagefind-summary>
+          <pagefind-results></pagefind-results>
+        </div>
+        <noscript>Search requires JavaScript. Browse the <a href="/writing">writing archive</a> instead.</noscript>
+      </>
+    )}
+  </section>
+</BaseLayout>
+
+<style>
+  .search-page {
+    max-width: var(--max-wide);
+    min-height: 65vh;
+    margin: 0 auto;
+    padding: 4rem 3rem;
+  }
+  .eyebrow {
+    color: var(--accent);
+    font-family: var(--font-mono);
+    font-size: 0.68rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+  }
+  h1 {
+    font-family: var(--font-display);
+    font-size: clamp(3rem, 7vw, 5.5rem);
+    line-height: 1;
+    text-transform: uppercase;
+    margin: 1rem 0;
+  }
+  .search-page > p { color: var(--grey-4); }
+  .search-page > .eyebrow { color: var(--accent); }
+  .search-notice, .search-ui { margin-top: 2rem; }
+  .search-ui {
+    max-width: 52rem;
+    --pf-border-focus: var(--accent);
+  }
+  noscript a { color: var(--accent); text-decoration: underline; }
+  @media (max-width: 768px) {
+    .search-page { padding: 3rem 1.5rem; }
+  }
+</style>
