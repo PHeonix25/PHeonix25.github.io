@@ -18,11 +18,13 @@ pnpm install --frozen-lockfile
 pnpm dev       # http://localhost:4321
 pnpm lint      # Astro, accessibility, and TypeScript lint rules
 pnpm check     # Astro and TypeScript diagnostics
-pnpm build     # production build into ./dist
+pnpm build     # production build and internal link check
 pnpm preview   # preview the production build locally
 ```
 
 Requires Node 24.16+ in the 24.x line (or 22.22.3+ in 22.x, or 26.3+) and [pnpm](https://pnpm.io/installation). The pnpm version is pinned in `package.json`. Run `pnpm lint`, `pnpm check`, and `pnpm build` before contributing; CI runs the same checks for pull requests.
+
+The build checks generated pages for broken internal links, anchors, and images. External links are not checked.
 
 ## Project structure
 

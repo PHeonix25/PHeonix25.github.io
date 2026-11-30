@@ -27,6 +27,9 @@ importers:
       '@eslint/js':
         specifier: ^10.0.1
         version: 10.0.1(eslint@10.16.0)
+      astro-better-link-checker:
+        specifier: ^1.0.1
+        version: 1.0.1(astro@7.4.13(@types/node@26.6.11)(yaml@2.9.1))
       eslint:
         specifier: ^10.16.0
         version: 10.16.0
@@ -1017,6 +1020,11 @@ packages:
   aria-query@5.3.2:
     resolution: {integrity: sha512-COROpnaoap1E2F000S62r6A60uHZnmlvomhfyT2DlTcrY1OrBKn2UhH7qn5wTC9zMvD0AY7csdPSNwKP+7WiQw==}
     engines: {node: '>= 0.4'}
+
+  astro-better-link-checker@1.0.1:
+    resolution: {integrity: sha512-W3MH2xpOUhaBS6S3eUs4zhXKbi6tfMRoSZqnkgHbCuf+jp3FelWMaVqxE68UP3GQzhfEa8/NeSQVBsO4kE/YnA==}
+    peerDependencies:
+      astro: '>=4.0.0'
 
   astro-eslint-parser@3.2.0:
     resolution: {integrity: sha512-WavQUarfgwSbpCq4xsdcIBdX5KArfI2d6DD8EIloJIMthnB1508iNpx4C77EhUyMd03LpEt8HAPzwF/cG0V39g==}
@@ -3137,6 +3145,10 @@ snapshots:
   anynum@1.0.1: {}
 
   aria-query@5.3.2: {}
+
+  astro-better-link-checker@1.0.1(astro@7.4.13(@types/node@26.6.11)(yaml@2.9.1)):
+    dependencies:
+      astro: 7.4.13(@types/node@26.6.11)(yaml@2.9.1)
 
   astro-eslint-parser@3.2.0:
     dependencies:
